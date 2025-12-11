@@ -1,0 +1,101 @@
+/* Add your CSS here to style your halloween page */
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    padding-bottom: 50px;
+    font-size: 50px;
+    color: orange;
+    text-shadow: 0 0 10px #CC5500, 0 0 20px #FF6F00;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 20px;
+    animation: spin 3s linear infinite;
+}
+h1{
+    color:#A020F0;
+    font-size: 85px;
+    text-align: center;
+}
+@keyframes shake {
+  0% { transform: translate(0, 0); }
+  10% { transform: translate(-2px, -2px); }
+  20% { transform: translate(-2px, 2px); }
+  30% { transform: translate(2px, 2px); }
+  40% { transform: translate(2px, -2px); }
+  50% { transform: translate(-2px, 2px); }
+  60% { transform: translate(2px, -2px); }
+  70% { transform: translate(-2px, -2px); }
+  80% { transform: translate(2px, 2px); }
+  90% { transform: translate(-2px, 2px); }
+  100% { transform: translate(0, 0); }
+}
+  main h1 {
+  color: #A020F0;
+  text-shadow: 0 0 10px #A020F0, 0 0 20px #8000FF;
+  animation: shake 0.4s infinite; 
+}
+main img{
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 8px solid black;
+  box-shadow: 0 0 15px #8000FF;
+  display: block;
+  margin: 0 auto;
+}
+main img:hover{
+    animation: shake 0.8s infinite;
+}
+#wrapper {
+  max-width: 1000px;
+  margin: 100px auto;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px #A020F0;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #A020F0, #FF7518);
+  background-attachment: fixed;
+}
+h2{
+    color: black;
+    text-shadow: 0 0 10px #39FF14, 0 0 10px #ADFF2F;
+    font-size: 50px;
+    animation: fade 8s ease-in-out infinite;
+}
+@keyframes fade {
+  0% { opacity: 0; }
+  50% { opacity: 1; }
+  100% { opacity: 0; }
+}
+p{
+  color: #FFD700;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 1.1rem;              
+  line-height: 1.6; 
+  text-align: center;
+  margin: 20px auto;  
+  width: 80%;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 15px;
+  border-radius: 10px;
+  text-shadow: 0 0 10px #CC5500, 0 0 20px #FF6F00;
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Favorite Devotionals</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-image">
+        <h1>My Favorite<br>Devotionals</h1>
+      </div>
+    </header>
+    <main>
+      <div class="content-box">
+        <!-- Add your devotional content here -->
+        <table class="Devo">
+          <thead>
+            <tr>
+              <th>Speaker</th>
+              <th>Title</th>
+              <th>Location</th>
+              <th>Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Jeffrey R. Holland</td>
+              <td>A Saint Through the Atonement of Christ the Lord</td>
+              <td>BYU</td>
+              <td>2022</td>
+            </tr>
+            <tr>
+              <td>Clark G. Gilbert</td>
+              <td>Finding the Savior in the Proclamation</td>
+              <td>I-Center</td>
+              <td>2025</td>
+            </tr>
+            <tr>
+              <td>Brik V. Eyre</td>
+              <td>Know Who You Really Are</td>
+              <td>Conference Center</td>
+              <td>2025</td>
+            </tr>
+          </tbody>
+          </tr>
+        </table>
+        <div id="form">
+          <h1>Add Your Devotional!</h1>
+          <form action="/submit" method="post">
+            <label for="name">Speaker:</label><br>
+            <input type="text" placeholder="Enter spekername here"/><br><br>
+
+            <label for="Title">Title:</label><br>
+            <input type="text" placeholder="Enter title here"><br><br>
+
+            <label for="Location">Location:</label><br>
+            <input type="text" placeholder="Enter location here"><br><br>
+
+            <label for="Year">Year Given:</label><br>
+            <input type="text" placeholder="Enter year given here"><br><br>
+
+            <input type="submit" value="Submit">
+          </form>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+
+</html>
